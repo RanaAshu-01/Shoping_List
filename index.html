@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping List </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="data.js" defer></script>
+    <script src="index.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <ul class="menu">
+            <li>Home</li>
+            <li>Men</li>
+            <li>Women</li>
+            <li>Kids</li>
+            <li>Electronics</li>
+        </ul>
+
+        <div class="right">
+            <input type="text" placeholder="Search..." id="searchBox" class="search">
+            <button class="searchBtn">Search</button>
+            <span class="cart">🛒 Cart</span>
+        </div>
+    </nav>
+
+    <div id="items"></div>
+    <div id="cartPage" class="cart-modal">
+        <span id="closeCart" class="close-btn">❌</span>
+        <h2>Your Cart</h2>
+        <div id="cartItems"></div>
+
+        <div class="tt">
+            <span id="totalprice"></span>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <div class="items">
+                <h2><span>S</span>HOP NOW</h2>
+                <ul>
+                    <li>Fresh & Quality Products</li>
+                    <li>Best Prices Guaranteed</li>
+                    <li>Easy & Secure Payments</li>
+                    <li>Fast Home Delivery</li>
+                    <li> Easy Return & Refund Policy</li>
+                    <li> Fast Home Delivery</li>
+                </ul>
+                <h2 class="end">SIGN UP FOR NEWSLETTER !</h2>
+            </div>
+            <div class="items2">
+                <h2><b>OUR</b><span> INFORMATION</span></h2>
+                <ul>
+                    <li>Home</li>
+                    <li>Men,s</li>
+                    <li>Women,s</li>
+                    <li>Kid,s</li>
+                    <li>Electronic,s</li>
+                    <li>About</li>
+                </ul>
+                <div class="links">
+                    <a href="https://facebook.com" target="_blank"><i class="fa fa-facebook facebook"></i></a>
+                    <a href="https://instagram.com"><i class="fa fa-instagram instagram"></i></a>
+                    <a href="https://twitter.com"><i class="fa fa-twitter twitter"></i></a>
+                    <a href="https://linkedin.com"><i class="fa fa-linkedin linkedin"></i></a>
+                </div>
+            </div>
+            <div class="items3">
+                <h3>CONTACT-US</h3>
+                <div>
+                    <i class="fa fa-phone"></i>
+                    <span>Phone Number</span>
+                    <p>+91 88130-71417</p>
+                </div>
+                <div>
+                    <i class="fa fa-envelope"></i>
+                    <span>Email Address</span>
+                    <p>Email: rashu5733@gmail.com</p>
+                </div>
+                <div>
+                    <i class="fa fa-map-marker"></i>
+                    <span>Location</span>
+                    <p>Broome St, NY 10002,California, USA.</p>
+                </div>
+
+                <input type="email" placeholder="Enter Your Email...">
+                <button>Sign-In</button>
+
+            </div>
+
+        </div>
+       
+        <span class="end-of-this"> © 2025 Your Website Name | Designed & Developed by Your Company</span>
+
+    </footer>
+
+
+</body>
+
+</html>
